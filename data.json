@@ -1,5 +1,59 @@
 [
   {
+    "tituloAudio": "Novedades de esta semana: 1 de diciembre",
+    "visible": true,
+    "noticias": [
+      {
+        "categoria": "IA (Modelos y seguridad)",
+        "fechaISO": "2026-11-30",
+        "fechaTexto": "30 Nov 2026 · Seguridad",
+        "titulo": "Anthropic retrasa el entrenamiento",
+        "resumen": "La creadora de Claude aplaza al menos seis semanas el inicio del entrenamiento de su próximo modelo para reforzar su seguridad.",
+        "imagen": "./archivos/1imagen01DC-v2.jpg",
+        "enlace": "https://apnews.com/article/anthropic-ia-modelo-seguridad-entrenamiento-dario-amodei-0d14cf93912310c732d238a9c78b136d",
+        "visible": true
+      },
+      {
+        "categoria": "IA (Marketing y visibilidad)",
+        "fechaISO": "2026-12-01",
+        "fechaTexto": "01 Dic 2026 · Herramientas",
+        "titulo": "Google mide las visitas desde la IA",
+        "resumen": "Search Console incorpora datos de clics desde las funciones de búsqueda con IA. Los informes por temas llegarán en las próximas semanas.",
+        "imagen": "./archivos/2imagen01DC-v2.jpg",
+        "enlace": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+        "visible": true
+      },
+      {
+        "categoria": "IA (Modelos y agentes)",
+        "fechaISO": "2026-12-01",
+        "fechaTexto": "01 Dic 2026 · Lanzamiento",
+        "titulo": "Amazon presenta Ergo",
+        "resumen": "El modelo de pesos abiertos está orientado a programación y tareas con agentes; las organizaciones pueden descargarlo y adaptarlo.",
+        "imagen": "./archivos/3imagen01DC-v2.jpg",
+        "enlace": "https://www.aboutamazon.com/amazon-ergo",
+        "visible": true
+      }
+    ],
+    "audioSrc": "Audio01DC-v2.m4a",
+    "audioMomentos": [
+      {
+        "segundo": 15,
+        "etiqueta": "00:15",
+        "titulo": "Anthropic · Seguridad"
+      },
+      {
+        "segundo": 43,
+        "etiqueta": "00:43",
+        "titulo": "Google · Búsqueda con IA"
+      },
+      {
+        "segundo": 57,
+        "etiqueta": "00:57",
+        "titulo": "Amazon · Ergo"
+      }
+    ]
+  },
+  {
     "tituloAudio": "Novedades de esta semana: 23 de noviembre",
     "audioSrc": "Audio23NV-natural.m4a",
     "visible": true,
