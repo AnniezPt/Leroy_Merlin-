@@ -1,5 +1,59 @@
 [
   {
+    "tituloAudio": "Novedades de esta semana: 4 de diciembre",
+    "audioSrc": "Audio04DC.m4a",
+    "visible": true,
+    "noticias": [
+      {
+        "categoria": "Creación visual",
+        "fechaISO": "2026-12-02",
+        "fechaTexto": "02 Dic 2026 · Contenidos",
+        "titulo": "Meta etiqueta la IA realista",
+        "resumen": "Meta limitará en Instagram y Facebook las recomendaciones de contenido realista con IA sin identificar.",
+        "imagen": "./archivos/1imagen04DC.jpg",
+        "enlace": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+        "visible": true
+      },
+      {
+        "categoria": "Estrategia y negocio",
+        "fechaISO": "2026-12-03",
+        "fechaTexto": "03 Dic 2026 · Comercio",
+        "titulo": "Agentes de IA y compras",
+        "resumen": "Globant destaca la importancia de datos de producto precisos y actualizados para los agentes de IA que ayudan a comprar.",
+        "imagen": "./archivos/2imagen04DC.jpg",
+        "enlace": "https://www.enretail.com/2026/12/03/globant-agentes-ia-retail-2026/",
+        "visible": true
+      },
+      {
+        "categoria": "Modelos y agentes",
+        "fechaISO": "2026-12-02",
+        "fechaTexto": "02 Dic 2026 · Productividad",
+        "titulo": "Los dots llegan a Europa",
+        "resumen": "Los asistentes proactivos de OpenAI llegan al Espacio Económico Europeo para usuarios adultos de ChatGPT Pro.",
+        "imagen": "./archivos/3imagen04DC.jpg",
+        "enlace": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "visible": true
+      }
+    ],
+    "audioMomentos": [
+      {
+        "segundo": 15,
+        "etiqueta": "00:15",
+        "titulo": "Meta · Contenido con IA"
+      },
+      {
+        "segundo": 40,
+        "etiqueta": "00:40",
+        "titulo": "Globant · Compras"
+      },
+      {
+        "segundo": 66,
+        "etiqueta": "01:06",
+        "titulo": "OpenAI · Dots"
+      }
+    ]
+  },
+  {
     "tituloAudio": "Novedades de esta semana: 1 de diciembre",
     "visible": true,
     "noticias": [
