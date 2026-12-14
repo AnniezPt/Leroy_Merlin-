@@ -1,5 +1,42 @@
 [
   {
+    "tituloAudio": "Novedades de esta semana: 15 de diciembre",
+    "audioSrc": "Audio15DC.m4a",
+    "visible": true,
+    "noticias": [
+      {
+        "categoria": "Modelos y agentes",
+        "fechaISO": "2026-12-11",
+        "fechaTexto": "11 Dic 2026 · Modelo",
+        "titulo": "GPT-6.3 Astra entiende audio y vídeo",
+        "resumen": "OpenAI presenta un modelo capaz de analizar sonido y movimiento directamente. También incorpora un modo persistente en Codex para dedicar más tiempo a tareas complejas.",
+        "imagen": "./archivos/1imagen15DC.jpg",
+        "enlace": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "visible": true
+      },
+      {
+        "categoria": "Creación visual",
+        "fechaISO": "2026-12-08",
+        "fechaTexto": "08 Dic 2026 · Creatividad",
+        "titulo": "Nano Banana 3 edita imágenes por partes",
+        "resumen": "El modelo de Google permite separar elementos, crear fondos transparentes y refinar imágenes paso a paso. Las funciones disponibles varían según la herramienta.",
+        "imagen": "./archivos/2imagen15DC.jpg",
+        "enlace": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "visible": true
+      },
+      {
+        "categoria": "Productividad",
+        "fechaISO": "2026-12-09",
+        "fechaTexto": "09 Dic 2026 · Productividad",
+        "titulo": "Gemini estrena agentes para equipos",
+        "resumen": "Google integra su agente en Workspace y presenta los minis, asistentes especializados en tareas concretas. Su despliegue comienza en fase de prueba y depende del plan.",
+        "imagen": "./archivos/3imagen15DC.jpg",
+        "enlace": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+        "visible": true
+      }
+    ]
+  },
+  {
     "tituloAudio": "Novedades de esta semana: 10 de diciembre",
     "audioSrc": "Audio10DC.m4a",
     "visible": true,
