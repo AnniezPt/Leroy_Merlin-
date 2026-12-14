@@ -1,5 +1,59 @@
 [
   {
+    "tituloAudio": "Novedades de esta semana: 10 de diciembre",
+    "audioSrc": "Audio10DC.m4a",
+    "visible": true,
+    "noticias": [
+      {
+        "categoria": "IA · Creatividad",
+        "fechaISO": "2026-12-08",
+        "fechaTexto": "08 Dic 2026 · Lanzamiento",
+        "titulo": "De apuntes a cómics con Gemini Notebook",
+        "resumen": "Google incorpora una opción para convertir apuntes e ideas en cómics con Nano Banana 3. Permite elegir el estilo, el idioma y la longitud, y revisar el resultado después. Una forma visual de presentar conceptos y materiales de formación.",
+        "imagen": "./archivos/1imagen10DC.jpg",
+        "enlace": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+        "visible": true
+      },
+      {
+        "categoria": "IA · Vídeo",
+        "fechaISO": "2026-12-08",
+        "fechaTexto": "08 Dic 2026 · Modelo",
+        "titulo": "HappyWan crea y edita vídeos",
+        "resumen": "Alibaba presenta HappyWan, un modelo que genera vídeos a partir de texto o imágenes y permite editar o ampliar clips. Según su documentación, admite referencias visuales y de audio y genera vídeos de hasta 45 segundos.",
+        "imagen": "./archivos/2imagen10DC.jpg",
+        "enlace": "https://www.alibabacloud.com/help/en/model-studio/happywan-video-generation-api-reference",
+        "visible": true
+      },
+      {
+        "categoria": "IA · Productividad",
+        "fechaISO": "2026-12-07",
+        "fechaTexto": "07 Dic 2026 · Modelo",
+        "titulo": "Cohere convierte voz en texto",
+        "resumen": "Transcribe 2 transforma audio en texto en 14 idiomas, incluido el español. Ofrece transcripciones literales o más limpias y una versión más pequeña para equipos con recursos limitados.",
+        "imagen": "./archivos/3imagen10DC.jpg",
+        "enlace": "https://docs.cohere.com/changelog/transcribe-2",
+        "visible": true
+      }
+    ],
+    "audioMomentos": [
+      {
+        "segundo": 12,
+        "etiqueta": "00:12",
+        "titulo": "Gemini Notebook"
+      },
+      {
+        "segundo": 35,
+        "etiqueta": "00:35",
+        "titulo": "HappyWan"
+      },
+      {
+        "segundo": 57,
+        "etiqueta": "00:57",
+        "titulo": "Cohere Transcribe 2"
+      }
+    ]
+  },
+  {
     "tituloAudio": "Novedades de esta semana: 4 de diciembre",
     "audioSrc": "Audio04DC.m4a",
     "visible": true,
