@@ -1,5 +1,42 @@
 [
   {
+    "tituloAudio": "Novedades de esta semana: 17 de diciembre",
+    "audioSrc": "Audio16DC.m4a",
+    "visible": true,
+    "noticias": [
+      {
+        "categoria": "Creación visual",
+        "fechaISO": "2026-12-15",
+        "fechaTexto": "15 Dic 2026 · Música",
+        "titulo": "Lyria 4 crea y edita música",
+        "resumen": "Google DeepMind presenta un modelo que genera música a partir de texto o audio y permite modificar partes de una composición. Las funciones dependen de la herramienta utilizada.",
+        "imagen": "./archivos/1imagen16DC.jpg",
+        "enlace": "https://deepmind.google/models/model-cards/lyria-4/",
+        "visible": true
+      },
+      {
+        "categoria": "Productividad",
+        "fechaISO": "2026-12-15",
+        "fechaTexto": "15 Dic 2026 · Modelo",
+        "titulo": "Gemini Decision 2 clasifica opciones",
+        "resumen": "El modelo de Google puntúa opciones a partir de texto, imágenes, audio o vídeo. Puede ayudar a clasificar consultas y dirigirlas al equipo adecuado; está disponible para desarrolladores y en vista previa para empresas.",
+        "imagen": "./archivos/2imagen16DC.jpg",
+        "enlace": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "visible": true
+      },
+      {
+        "categoria": "Modelos y agentes",
+        "fechaISO": "2026-12-14",
+        "fechaTexto": "14 Dic 2026 · Actualización",
+        "titulo": "DeepSeek mejora su modelo Flash",
+        "resumen": "DeepSeek actualiza V4.1 Flash para tareas complejas y uso de herramientas. Con una integración adecuada y permisos, puede ayudar a realizar tareas en un ordenador. Disponible en web, aplicación y API.",
+        "imagen": "./archivos/3imagen16DC.jpg",
+        "enlace": "https://api-docs.deepseek.com/updates/",
+        "visible": true
+      }
+    ]
+  },
+  {
     "tituloAudio": "Novedades de esta semana: 15 de diciembre",
     "audioSrc": "Audio15DC.m4a",
     "visible": true,
