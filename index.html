@@ -114,6 +114,14 @@
         }
     </style>
 
+<style>
+.xmas-snow { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:9999; }
+.xmas-flake { position:absolute; top:-20px; color:white; text-shadow:0 1px 4px #7393a1; animation: xmas-fall linear infinite; opacity:.8; }
+@keyframes xmas-fall { to { transform:translate3d(35px,105vh,0) rotate(180deg); } }
+@media (prefers-reduced-motion: reduce) { .xmas-snow { display:none; } }
+.xmas-letter {position:relative;display:inline-block;}
+.xmas-hat {position:absolute;width:24px;height:20px;left:-5px;top:-16px;transform:rotate(-12deg);pointer-events:none;}
+</style>
 </head>
 <body class="text-gray-800 antialiased pb-12 relative">
 
@@ -124,7 +132,7 @@
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
             <div>
                 <h1 class="text-2xl font-bold text-gray-900 tracking-tight">Boletín Noticias</h1>
-                <p class="text-sm text-gray-500 font-medium">Leroy Merlin</p>
+                <p class="text-sm text-gray-500 font-medium">Leroy Merli<span class="xmas-letter">n<svg class="xmas-hat" viewBox="0 0 32 26" aria-hidden="true"><path fill="#d42e36" d="M4 20 Q8 2 17 2 Q24 2 29 10 Q22 7 19 10 L26 20Z"/><circle cx="29" cy="10" r="3" fill="white"/><rect x="3" y="18" width="24" height="6" rx="3" fill="white" stroke="#ddd"/></svg></span></p>
                 <nav aria-label="Navegación principal" class="flex items-center gap-4 mt-2 text-sm font-semibold">
                     <a href="./" aria-current="page" class="text-gray-800 underline underline-offset-4">Noticias</a>
                     <a href="./biblioteca.html" class="text-lm-dark hover:text-gray-900 underline underline-offset-4">Biblioteca</a>
@@ -461,5 +469,7 @@
         cargarDatos();
 
     </script>
+<div class="xmas-snow" aria-hidden="true"><span class="xmas-flake" style="left:0%;font-size:8px;animation-duration:9s;animation-delay:-0s">❄</span><span class="xmas-flake" style="left:37%;font-size:11px;animation-duration:11s;animation-delay:-1.7s">❄</span><span class="xmas-flake" style="left:74%;font-size:14px;animation-duration:13s;animation-delay:-3.4s">❄</span><span class="xmas-flake" style="left:11%;font-size:17px;animation-duration:15s;animation-delay:-5.1s">❄</span><span class="xmas-flake" style="left:48%;font-size:8px;animation-duration:17s;animation-delay:-6.8s">❄</span><span class="xmas-flake" style="left:85%;font-size:11px;animation-duration:19s;animation-delay:-8.5s">❄</span><span class="xmas-flake" style="left:22%;font-size:14px;animation-duration:21s;animation-delay:-10.2s">❄</span><span class="xmas-flake" style="left:59%;font-size:17px;animation-duration:9s;animation-delay:-11.9s">❄</span><span class="xmas-flake" style="left:96%;font-size:8px;animation-duration:11s;animation-delay:-13.6s">❄</span><span class="xmas-flake" style="left:33%;font-size:11px;animation-duration:13s;animation-delay:-15.299999999999999s">❄</span><span class="xmas-flake" style="left:70%;font-size:14px;animation-duration:15s;animation-delay:-17s">❄</span><span class="xmas-flake" style="left:7%;font-size:17px;animation-duration:17s;animation-delay:-18.7s">❄</span><span class="xmas-flake" style="left:44%;font-size:8px;animation-duration:19s;animation-delay:-20.4s">❄</span><span class="xmas-flake" style="left:81%;font-size:11px;animation-duration:21s;animation-delay:-22.099999999999998s">❄</span><span class="xmas-flake" style="left:18%;font-size:14px;animation-duration:9s;animation-delay:-23.8s">❄</span><span class="xmas-flake" style="left:55%;font-size:17px;animation-duration:11s;animation-delay:-25.5s">❄</span><span class="xmas-flake" style="left:92%;font-size:8px;animation-duration:13s;animation-delay:-27.2s">❄</span><span class="xmas-flake" style="left:29%;font-size:11px;animation-duration:15s;animation-delay:-28.9s">❄</span><span class="xmas-flake" style="left:66%;font-size:14px;animation-duration:17s;animation-delay:-30.599999999999998s">❄</span><span class="xmas-flake" style="left:3%;font-size:17px;animation-duration:19s;animation-delay:-32.3s">❄</span><span class="xmas-flake" style="left:40%;font-size:8px;animation-duration:21s;animation-delay:-34s">❄</span><span class="xmas-flake" style="left:77%;font-size:11px;animation-duration:9s;animation-delay:-35.699999999999996s">❄</span><span class="xmas-flake" style="left:14%;font-size:14px;animation-duration:11s;animation-delay:-37.4s">❄</span><span class="xmas-flake" style="left:51%;font-size:17px;animation-duration:13s;animation-delay:-39.1s">❄</span></div>
 </body>
 </html>
+
