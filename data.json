@@ -1,5 +1,41 @@
 [
   {
+    "tituloAudio": "Novedades de esta semana: 22 de diciembre",
+    "visible": true,
+    "noticias": [
+      {
+        "categoria": "Creación visual",
+        "fechaISO": "2026-12-21",
+        "fechaTexto": "21 Dic 2026 · Diseño 3D",
+        "titulo": "Claude estrena modelos y diseño 3D",
+        "resumen": "Anthropic presenta Opus 5.6 y Sonnet 5.6, con mejoras en análisis y trabajo visual. Claude 3D Builds permite diseñar objetos desde una descripción y exportarlos para fabricarlos o imprimirlos.",
+        "imagen": "./archivos/1imagen22DC.jpg",
+        "enlace": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "visible": true
+      },
+      {
+        "categoria": "Estrategia y negocio",
+        "fechaISO": "2026-12-21",
+        "fechaTexto": "21 Dic 2026 · Comercio",
+        "titulo": "Amazon prueba compras con un agente externo",
+        "resumen": "En Estados Unidos, Instinct ya muestra recomendaciones de Alexa for Shopping en sus conversaciones. Los usuarios descubren productos allí y continúan la compra en Amazon.",
+        "imagen": "./archivos/2imagen22DC.jpg",
+        "enlace": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
+        "visible": true
+      },
+      {
+        "categoria": "Modelos y agentes",
+        "fechaISO": "2026-12-22",
+        "fechaTexto": "22 Dic 2026 · Modelo",
+        "titulo": "Kimi lanza un modelo rápido y más económico",
+        "resumen": "Moonshot AI presenta Kimi K3.2 Flash para tareas cotidianas. Empieza a llegar a sus productos; el acceso por API y los pesos abiertos están previstos para las próximas semanas.",
+        "imagen": "./archivos/3imagen22DC.jpg",
+        "enlace": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "visible": true
+      }
+    ]
+  },
+  {
     "tituloAudio": "Novedades de esta semana: 17 de diciembre",
     "audioSrc": "Audio16DC.m4a",
     "visible": true,
